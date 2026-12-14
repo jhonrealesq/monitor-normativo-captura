@@ -1,6 +1,10 @@
                               COMUNICADO 31
                              30 de septiembre de 2026
 
+ Fe de erratas. El 13 de noviembre de 2026 se corrige el comunicado de prensa de la
+   Sentencia C-317 en lo relacionado con el acápite segundo: decisión, y el título del
+                                    comunicado.
+
     El comunicado 31 contiene seis decisiones. Se presenta en el siguiente índice sus
                              principales ejes temáticos:
 
@@ -8,15 +12,17 @@ Sentencia C-316/26: La Corte Constitucional se inhibió de pronunciarse sobre la
 del Estatuto Tributario que excluye de la compensación determinadas pérdidas fiscales, por
 ineptitud sustantiva de la demanda.
 
-Sentencia C-317/26: La Corte Constitucional decidió declarar exequibles las expresiones
-“únicamente” y “sin necesidad de publicación en un medio escrito”, contenidas en el
-artículo 10 de la Ley 2213 de 2022, en el entendido de que la inscripción en el Registro
-Nacional de Personas Emplazadas (RNPE) constituye el mecanismo general, principal y
-obligatorio de emplazamiento, sin excluir la adopción de un medio complementario
-cuando existan barreras significativas de acceso al entorno digital. Asimismo, exhortó a las
-autoridades competentes a fortalecer las políticas de acceso significativo a internet y
-ordenó a la Defensoría del Pueblo realizar seguimiento a la aplicación del
-condicionamiento.
+Sentencia C-317/26: La Sala Plena de la Corte Constitucional decidió declarar EXEQUIBLES
+las expresiones “únicamente” y “sin necesidad de publicación en un medio escrito”,
+contenidas en el artículo 10 de la Ley 2213 de 2022, en el entendido de que la inscripción
+en el Registro Nacional de Personas Emplazadas (RNPE) constituye el mecanismo general y
+obligatorio de emplazamiento, sin perjuicio de que la autoridad judicial disponga, de
+manera excepcional y motivada, un medio complementario de publicidad cuando la
+utilización exclusiva del registro reduzca de manera significativa la posibilidad de que la
+persona emplazada conozca la actuación. Asimismo, exhortó al Gobierno nacional y al
+Consejo Superior de la Judicatura a fortalecer la accesibilidad del RNPE y a promover la
+capacitación en su uso, y dispuso comunicar la decisión a la Procuraduría General de la
+Nación y a la Defensoría del Pueblo.
 
 Sentencia C-318/26: La Corte declaró inexequible la expresión “conducta obscena”,
 como una “falta disciplinaria grave” de las personas privadas de la libertad, por
@@ -39,14 +45,14 @@ en el artículo 79 del Código General del Proceso no desconoce el artículo 83 
 Constitución Política, porque se trata de una presunción legal que admite prueba en
 contrario, exige la verificación judicial de la conducta y garantiza el derecho de defensa y
 contradicción.
-Sentencia C-316/26
+
+Sentencia C-316/26
 M.P. Carlos Camargo Assis
-Expediente D-17395
+Expediente D-17395
 
 La Corte se inhibió de pronunciarse sobre la disposición del Estatuto Tributario que
 excluye de la compensación determinadas pérdidas fiscales, por ineptitud
 sustantiva de la demanda
-
     1. Norma demandada
 
 
@@ -175,47 +181,49 @@ Sentencia C-317/26
 M.P. Héctor Alfonso Carvajal Londoño
 Expediente D-16919
 
-La Corte Constitucional decidió declarar exequibles las expresiones
-“únicamente” y “sin necesidad de publicación en un medio escrito”,
-contenidas en el artículo 10 de la Ley 2213 de 2022, en el entendido de que
-la inscripción en el Registro Nacional de Personas Emplazadas (RNPE)
-constituye el mecanismo general, principal y obligatorio de emplazamiento,
-sin excluir la adopción de un medio complementario cuando existan
-barreras significativas de acceso al entorno digital. Asimismo, exhortó a las
-autoridades competentes a fortalecer las políticas de acceso significativo a
-internet y ordenó a la Defensoría del Pueblo realizar seguimiento a la
-aplicación del condicionamiento.
-Demanda de inconstitucionalidad contra las expresiones “únicamente” y “sin necesidad
-de publicación en un medio escrito” contenidas en el artículo 10 (parcial) de la Ley 2213 de
-2022, “[P]or medio de la cual se establece la vigencia permanente del Decreto Legislativo
-806 de 2020 y se adoptan medidas para implementar las tecnologías de la información y
-las comunicaciones en las actuaciones judiciales, agilizar los procesos judiciales y
-flexibilizar la atención a los usuarios del servicio de justicia y se dictan otras disposiciones”.
+La Sala Plena de la Corte Constitucional decidió declarar EXEQUIBLES las
+expresiones “únicamente” y “sin necesidad de publicación en un medio
+escrito”, contenidas en el artículo 10 de la Ley 2213 de 2022, en el entendido
+de que la inscripción en el Registro Nacional de Personas Emplazadas (RNPE)
+constituye el mecanismo general y obligatorio de emplazamiento, sin
+perjuicio de que la autoridad judicial disponga, de manera excepcional y
+motivada, un medio complementario de publicidad cuando la utilización
+exclusiva del registro reduzca de manera significativa la posibilidad de que
+la persona emplazada conozca la actuación. Asimismo, exhortó al
+Gobierno nacional y al Consejo Superior de la Judicatura a fortalecer la
+accesibilidad del RNPE y a promover la capacitación en su uso, y dispuso
+comunicar la decisión a la Procuraduría General de la Nación y a la
+Defensoría del Pueblo.
 
 
    1. Norma demandada
+                                                 realizarse en aplicación del
+                                                 artículo 108 del Código General
+                                                 del Proceso se harán únicamente
+            Ley 2213 de 2022                     en el registro nacional de personas
+                (junio 13)                       emplazadas, sin necesidad de
+                                                 publicación en un medio escrito.
+  Diario Oficial No. 52.064 de 13 de junio
+  de 2022
 
-                                                            ARTÍCULO 10. EMPLAZAMIENTO
-                                                            PARA NOTIFICACIÓN PERSONAL.
-             Ley 2213 de 2022                               Los emplazamientos que deban
-                 (junio 13)                                 realizarse en aplicación del
-                                                            artículo 108 del Código General
-   Diario Oficial No. 52.064 de 13 de junio                 del Proceso se harán únicamente
-   de 2022                                                  en el registro nacional de personas
-                                                            emplazadas, sin necesidad de
-   “Por medio de la cual se establece la                    publicación en un medio escrito.
-   vigencia permanente del Decreto
-   Legislativo 806 de 2020 y se adoptan
-   medidas      para       implementar     las
-   tecnologías de la información y las
-   comunicaciones en las actuaciones
-   judiciales,    agilizar     los   procesos
-   judiciales y flexibilizar la atención a los
-   usuarios del servicio de justicia y se
-   dictan otras disposiciones”
+  “Por medio de la cual se establece la
+  vigencia permanente del Decreto
+  Legislativo 806 de 2020 y se adoptan
+  medidas      para       implementar     las
+  tecnologías de la información y las
+  comunicaciones en las actuaciones
+  judiciales,    agilizar     los   procesos
+  judiciales y flexibilizar la atención a los
+  usuarios del servicio de justicia y se
+  dictan otras disposiciones”
 
-                      (…)
-                                                                                1
+                     (…)
+
+      ARTÍCULO 10. EMPLAZAMIENTO
+      PARA NOTIFICACIÓN PERSONAL.
+      Los emplazamientos que deban
+                                                                             1
+
 
 
    2. Decisión:
@@ -224,58 +232,28 @@ PRIMERO. Declarar EXEQUIBLES, por el cargo analizado, las expresiones
 “únicamente” y “sin necesidad de publicación en un medio escrito”,
 contenidas en el artículo 10 de la Ley 2213 de 2022, en el entendido de que
 la inscripción en el Registro Nacional de Personas Emplazadas constituye el
-mecanismo general, principal y obligatorio de emplazamiento, pero no
-excluye el deber de la autoridad judicial de disponer, mediante providencia
-motivada, un medio complementario de publicidad cuando, a partir de
-elementos objetivos disponibles en el proceso, existan indicios serios y
-verificables de que la persona emplazada enfrenta barreras significativas de
-acceso al entorno digital que pueden tornar ineficaz la publicidad de la
-actuación. En esos eventos, el emplazamiento se entenderá surtido cuando
-se hayan cumplido la inscripción en el registro y el medio complementario
-ordenado, y el término legal se contará a partir de la actuación realizada en
-último lugar.
-SEGUNDO. EXHORTAR al Gobierno nacional, por conducto del Ministerio de
-Tecnologías de la Información y las Comunicaciones y del Ministerio de
-Justicia y del Derecho, y al Consejo Superior de la Judicatura para que, dentro
-del ámbito de sus competencias y de manera coordinada, continúen y
-fortalezcan las políticas destinadas a garantizar el acceso significativo a
-internet como instrumento para el ejercicio efectivo del derecho de acceso
-a la administración de justicia, con especial prioridad en las zonas rurales,
-apartadas y dispersas, las comunidades étnicas, las personas con
-discapacidad y los territorios afectados por el conflicto armado.
-TERCERO. EXHORTAR al Gobierno nacional, por conducto del Ministerio de
-Tecnologías de la Información y las Comunicaciones y del Ministerio de
-Justicia y del Derecho, y al Consejo Superior de la Judicatura para que
-produzcan anualmente, publiquen de manera desagregada por
-departamento y municipio y suministren oportunamente a la Defensoría del
-Pueblo información sobre: (i) el acceso y utilización efectiva de los canales
-digitales de la Rama Judicial; (ii) las barreras de conectividad, asequibilidad,
-dispositivos, habilidades digitales y accesibilidad; (iii) la eficacia de las
-notificaciones y emplazamientos digitales; y (iv) el impacto diferenciado de la
-digitalización sobre los grupos y territorios que enfrentan mayores barreras.
-CUARTO. ORDENAR a la Defensoría del Pueblo que, en el marco de su
-autonomía constitucional y durante los tres (3) años siguientes a la notificación
-de esta sentencia, realice seguimiento a la aplicación del condicionamiento
-dispuesto en el numeral primero y a la eficacia del emplazamiento respecto
-de las personas que enfrentan barreras de acceso al entorno digital, y
-publique anualmente un informe con las recomendaciones dirigidas a las
-autoridades competentes.
-Para ese seguimiento, la Defensoría podrá solicitar información al Ministerio de
-Tecnologías de la Información y las Comunicaciones, al Ministerio de Justicia
-y del Derecho, al Consejo Superior de la Judicatura, a la Dirección Ejecutiva
-de Administración Judicial y a las demás autoridades competentes.
-El informe anual deberá: (i) contener información territorial y
-poblacionalmente desagregada; (ii) identificar barreras de cobertura,
-calidad, continuidad, asequibilidad, dispositivos, habilidades digitales y
-accesibilidad; (iii) examinar los efectos de esas barreras sobre el conocimiento
-de las actuaciones judiciales y la utilización de los servicios de justicia; (iv)
-evaluar la aplicación del condicionamiento dispuesto en esta sentencia; y (v)
-formular recomendaciones a las autoridades competentes.
-Los informes que se elaboren deberán remitirse al Ministerio de Tecnologías de
-la Información y las Comunicaciones, al Ministerio de Justicia y del Derecho,
-al Consejo Superior de la Judicatura y al Congreso de la República, sin
-perjuicio de la autonomía de la Defensoría para definir la metodología y los
-instrumentos que considere pertinentes.
+mecanismo general y obligatorio de emplazamiento, sin perjuicio de que la
+autoridad que ejerza funciones jurisdiccionales disponga, de manera
+excepcional y en la misma providencia que ordena el emplazamiento, un
+medio complementario de publicidad cuando, a partir de los elementos
+disponibles en el expediente, concluya razonada y motivadamente que la
+utilización exclusiva de dicho registro reduce de manera significativa la
+posibilidad de que la persona emplazada conozca la actuación. En esos
+eventos, el emplazamiento se entenderá surtido cuando hayan transcurrido
+quince (15) días contados a partir de la última actuación de publicidad, sea
+esta la inscripción en el registro o el medio complementario ordenado.
+
+SEGUNDO. EXHORTAR al Gobierno nacional, por conducto de los ministros de
+Tecnologías de la Información y las Comunicaciones y de Justicia y del
+Derecho, y al Consejo Superior de la Judicatura para que, dentro del ámbito
+de sus competencias y de manera coordinada, adopten las medidas
+necesarias para fortalecer la accesibilidad del Registro Nacional de Personas
+Emplazadas y promuevan la capacitación en el acceso y uso de los sistemas
+digitales de la administración de justicia, en particular de dicho registro.
+
+TERCERO. COMUNICAR la presente decisión a la Procuraduría General de la
+Nación y a la Defensoría del Pueblo, para lo de su competencia.
+
    3. Síntesis de los fundamentos
 
 La Sala Plena de la Corte Constitucional descartó la existencia de cosa
@@ -289,7 +267,7 @@ modernización, celeridad y eficiencia de la administración de justicia. Sin
 embargo, advirtió que la exclusividad absoluta del medio digital puede
 afectar de manera desproporcionada a las personas que enfrentan barreras
 de acceso a internet.
-La Sala concluyó que la regla acusada, aunque está formulada en términos
+La Sala concluyó que la regla acusada, aunque está formulada en términos
 generales, puede producir un impacto diferenciado sobre quienes no
 cuentan con condiciones suficientes para consultar el registro. Por ello,
 consideró necesario armonizar la digitalización de la justicia con la igualdad
@@ -301,7 +279,7 @@ obligatorio, pero la autoridad judicial deberá disponer un medio
 complementario de publicidad cuando existan elementos objetivos que
 permitan advertir que las barreras digitales pueden tornar ineficaz el
 emplazamiento.
-Finalmente, la Corte exhortó a las autoridades competentes a continuar las
+Finalmente, la Corte exhortó a las autoridades competentes a continuar las
 acciones dirigidas a reducir la brecha digital y ordenó a la Defensoría del
 Pueblo realizar seguimiento a la aplicación del condicionamiento.
 Sentencia C-318/26
@@ -320,23 +298,24 @@ de la Ley 65 de 1993 —Código Penitenciario y Carcelario—.
    1. Norma demandada
 
 
-               Ley 65 de 1993                 Son faltas graves las siguientes:
+                                        Ley 65 de 1993
 
-             (agosto 19 de 1993)                               [...]
+                                     (agosto 19 de 1993)
 
-     POR LA CUAL SE EXPIDE EL CÓDIGO
-                                                     6. Conducta obscena.
-       PENITENCIARIO Y CARCELARIO
+              POR LA CUAL SE EXPIDE EL CÓDIGO PENITENCIARIO Y CARCELARIO
 
-                     [...]
+                                              [...]
 
-       Artículo 121. CLASIFICACIÓN DE
-      FALTAS. Las faltas se clasifican en
-                leves y graves.
+       Artículo 121. CLASIFICACIÓN DE FALTAS. Las faltas se clasifican en leves y graves.
 
-                     [...]
+                                              [...]
 
-   2. Decisión
+                             Son faltas graves las siguientes:
+
+                                              [...]
+
+                                    6. Conducta obscena.
+   2. Decisión
 
 DECLARAR LA INEXEQUIBILIDAD del numeral 6, inciso segundo del artículo 121
 de la Ley 65 de 1993, “Por la cual se expide el Código Penitenciario y
@@ -350,7 +329,7 @@ considerar que desconoce el debido proceso previsto en el artículo 29 de la
 Constitución. El cargo fue admitido respecto de dos reproches relacionados
 pero conceptualmente diferenciables: (i) legalidad, en sus exigencias de
 tipicidad y taxatividad, y (ii) culpabilidad. Aunque la demanda aludió
-también a la dignidad humana, la igualdad y la posible afectación diferencial
+también a la dignidad humana, la igualdad y la posible afectación diferencial
 de las personas LGBTIQ+ privadas de la libertad, los accionantes aclararon que
 estas consideraciones no constituían cargos autónomos, sino argumentos
 destinados a reforzar los reproches admitidos.
@@ -375,7 +354,7 @@ indeterminaciones superables e insuperables; (iii) delimitó el principio de
 culpabilidad y su relación con la responsabilidad subjetiva y el derecho
 sancionador de acto; y (iv) aplicó esas reglas a los dos reproches y determinó
 el remedio constitucional.
-La decisión partió de que el derecho disciplinario admite una tipicidad más
+La decisión partió de que el derecho disciplinario admite una tipicidad más
 flexible que la penal. El legislador puede utilizar tipos abiertos, normas en
 blanco, remisiones y conceptos jurídicos indeterminados. Sin embargo, esa
 flexibilidad no significa ausencia de tipicidad: debe existir un núcleo básico
@@ -389,7 +368,7 @@ La Sentencia C-350 de 2009 fue utilizada como precedente especialmente
 próximo: la Corte había declarado inexequible una falta disciplinaria
 construida alrededor de “la moral o las buenas costumbres” porque, utilizada
 como supuesto autónomo de sanción, carecía de parámetros objetivos
-suficientes. El proyecto aclaró, sin embargo, que “no toda categoría moral o
+suficientes. El proyecto aclaró, sin embargo, que “no toda categoría moral o
 valorativa es inconstitucional”; el problema aparece cuando el ordenamiento
 no ofrece criterios que permitan concretarla.
 Aplicadas esas reglas, se realizó un examen sucesivo de todas las fuentes
@@ -413,7 +392,7 @@ preciso sobre la conducta sancionada se proyecta sobre la imposibilidad de
 estructurar adecuadamente el juicio. De ahí que se precise que el vicio directo
 y suficiente para retirar la norma es la violación del principio de legalidad, pero
 la indeterminación compromete adicionalmente la culpabilidad.
-El proyecto descartó la exequibilidad condicionada, entender que “conducta
+El proyecto descartó la exequibilidad condicionada, entender que “conducta
 obscena” significa exclusivamente una conducta “sexual, explícita, que
 produzca una afectación real y comprobable y que recaiga sobre
 determinados bienes jurídicos” exigiría incorporar judicialmente cuatro
@@ -427,7 +406,7 @@ Expediente T – 11.862.653
 La Corte Constitucional confirmó las decisiones que negaron la acción de
 tutela promovida por una víctima que, como parte civil, pretendía interponer
 el recurso extraordinario de casación contra la sentencia que resolvió la
-impugnación especial. Además, reiteró el exhorto al Congreso para que
+impugnación especial. Además, reiteró el exhorto al Congreso para que
 regule de manera integral esta garantía.
 
       1. Antecedentes
@@ -455,7 +434,7 @@ instancia. Contra esta decisión la accionante interpuso el recurso
 extraordinario de casación, frente al cual la Sala de Casación Penal de la
 Corte Suprema de Justicia por Auto del 1 de julio de 2025 se abstuvo de dar
 trámite. Lo anterior, con fundamento en la regla fijada en el auto AP1263-2019,
-según la cual contra la decisión que resuelve la impugnación especial no
+según la cual contra la decisión que resuelve la impugnación especial no
 procede la casación.
 
 Contra la providencia judicial mediante la cual la Sala de Casación Penal de
@@ -470,7 +449,8 @@ de graves violaciones a los derechos humanos y el deber de aplicar el
 enfoque de género, y (iii) vulneró directamente la Constitución, en particular
 sus derechos a la igualdad procesal, al acceso a la administración de justicia,
 a la libertad de expresión y a una vida libre de violencias.
-Las salas de Casación Civil, Agraria y Rural y de Casación Laboral de la Corte
+
+Las salas de Casación Civil, Agraria y Rural y de Casación Laboral de la Corte
 Suprema de Justicia negaron el amparo en primera y segunda instancia, al
 considerar razonable la aplicación de la regla según la cual la casación no
 procede contra lo resuelto en la impugnación especial.
@@ -499,7 +479,7 @@ contra la decisión que la resuelve no procede la casación. No obstante,
 precisó que este caso se diferencia del resuelto en la Sentencia-317 de 2023
 porque quien pretende acudir a la casación es la parte civil. Por ello, identificó
 la necesidad de desarrollar un marco jurídico sobre los derechos de las
-víctimas frente a la regla de improcedencia de la casación contra la
+víctimas frente a la regla de improcedencia de la casación contra la
 sentencia que resuelve la impugnación especial.
 
 Seguidamente, al pronunciarse sobre las causales específicas de
@@ -515,7 +495,7 @@ el desconocimiento del precedente, puesto que no existe una decisión previa
 que haya resuelto un problema jurídico sustancialmente idéntico o lo
 suficientemente semejante. Al respecto, la Corte precisó que el enfoque de
 género tiene un carácter transversal que se proyecta incluso sobre las normas
-procesales, por lo que es relevante ponderar la condición de mujer, periodista
+procesales, por lo que es relevante ponderar la condición de mujer, periodista
 y víctima de la accionante. No obstante, al examinar el caso concreto, la
 Corte determinó que ello no permite atribuir a la Sala de Casación Penal una
 competencia inexistente, habilitar la procedencia de un recurso en contravía
@@ -539,12 +519,11 @@ impugnación especial, reiteró el exhorto formulado en la Sentencia SU-317 de
 Suprema de Justicia para que, si lo consideran pertinente, ejerzan la iniciativa
 legislativa sobre la materia.
 
-
       3. Decisión
 
 PRIMERO. CONFIRMAR la Sentencia del 15 de octubre de 2025, a través de la
 cual la Sala de Casación Laboral de la Corte Suprema de Justicia resolvió
-confirmar el fallo proferido en primera instancia por la Sala de Casación Civil,
+confirmar el fallo proferido en primera instancia por la Sala de Casación Civil,
 Agraria y Rural de la Corte Suprema de Justicia, que negó el amparo
 deprecado.
 
@@ -560,7 +539,9 @@ desarrollen su iniciativa legislativa sobre este particular.
 TERCERO. Por Secretaría General de esta Corporación, LÍBRENSE las
 comunicaciones previstas en el artículo 36 del Decreto 2591 de 1991, para los
 fines allí contemplados.
-Sentencia C-320/26
+
+
+Sentencia C-320/26
 M.P. Juan Carlos Cortés González
 Expediente D-16883
 Es constitucional la medida de redención de pena que abona dos días de
@@ -569,37 +550,37 @@ vulneración al principio de consecutividad e identidad flexible
 
 1. Normas demandadas
 
-       “Ley 2466 de 2025
-                                          ARTÍCULO 19. Experiencia laboral
-            (Junio 25)                    de personas privadas de la
-                                          libertad.      Las        actividades
-Diario Oficial No. 53.160 de 25 de        productivas     y     ocupacionales
-           junio de 2025                  desarrolladas por la población
-                                          privada de la libertad serán
-Por medio de la cual se modifica          reconocidas como experiencia
-parcialmente normas laborales y           laboral previa certificación de las
-se adopta una Reforma Laboral             entidades correspondientes con la
-para el trabajo decente y digno           finalidad de posibilitar su ingreso al
-          en Colombia                     mercado      laboral,     mitigar   la
-                                          discriminación laboral y disminuir la
-  EL CONGRESO DE COLOMBIA                 probabilidad de reincidencia. Se
-         DECRETA:                         concederá la redención de pena
-            […]                           por trabajo a las personas privadas
-                                          de la libertad y se les abonará dos
-           TÍTULO II.                     días de reclusión por tres días de
-  RELACIONES INDIVIDUALES DE              trabajo.
-          TRABAJO.
-              […]                         Parágrafo. El Ministerio de Trabajo
-                                          en un término de 6 meses expedirá
-          CAPÍTULO III.                   la reglamentación necesaria para
-MEDIDAS PARA LA ELIMINACIÓN               el    reconocimiento      de    las
-DE LA VIOLENCIA, EL ACOSO Y LA            actividades      productivas      y
- DISCRIMINACIÓN EN EL MUNDO               ocupacionales en los centros
-                                          penitenciarios como experiencia
-         DEL TRABAJO.
-                                          profesional.”.
-              […]
+       “Ley 2466 de 2025                     RELACIONES INDIVIDUALES DE
+                                                     TRABAJO.
+            (Junio 25)                                  […]
 
+Diario Oficial No. 53.160 de 25 de                   CAPÍTULO III.
+           junio de 2025                   MEDIDAS PARA LA ELIMINACIÓN
+                                           DE LA VIOLENCIA, EL ACOSO Y LA
+Por medio de la cual se modifica            DISCRIMINACIÓN EN EL MUNDO
+parcialmente normas laborales y                     DEL TRABAJO.
+se adopta una Reforma Laboral                            […]
+para el trabajo decente y digno
+          en Colombia                      ARTÍCULO 19. Experiencia laboral
+                                           de personas privadas de la
+  EL CONGRESO DE COLOMBIA                  libertad.     Las       actividades
+         DECRETA:                          productivas    y     ocupacionales
+            […]                            desarrolladas por la población
+                                           privada de la libertad serán
+            TÍTULO II.                     reconocidas como experiencia
+                                           laboral previa certificación de las
+entidades correspondientes con la
+finalidad de posibilitar su ingreso al      Parágrafo. El Ministerio de Trabajo
+mercado      laboral,     mitigar   la      en un término de 6 meses expedirá
+discriminación laboral y disminuir la       la reglamentación necesaria para
+probabilidad de reincidencia. Se            el    reconocimiento      de    las
+concederá la redención de pena              actividades      productivas      y
+por trabajo a las personas privadas         ocupacionales en los centros
+                                            penitenciarios como experiencia
+de la libertad y se les abonará dos
+                                            profesional.”.
+días de reclusión por tres días de
+trabajo.
 
 
 2. Decisión
@@ -607,7 +588,8 @@ DE LA VIOLENCIA, EL ACOSO Y LA            actividades      productivas      y
 PRIMERO. ESTARSE A LO RESUELTO en la Sentencia C-030 de 2026, por el cargo
 de unidad de materia formulado contra el artículo 19 (parcial) de la Ley 2466
 de 2025.
-SEGUNDO. Declarar EXEQUIBLE la expresión “Se concederá la redención de
+
+SEGUNDO. Declarar EXEQUIBLE la expresión “Se concederá la redención de
 pena por trabajo a las personas privadas de la libertad y se les abonará dos
 días de reclusión por tres días de trabajo.” contenida en el artículo 19 de la Ley
 2466 de 2025, por el cargo de violación al principio de consecutividad e
@@ -635,7 +617,7 @@ configuró la cosa juzgada constitucional respecto de la Sentencia C-030 de
 
 Respecto del segundo cargo, la Corte Constitucional se preguntó si la referida
 medida constituyó una temática novedosa y autónoma en el trámite
-legislativo de la reforma laboral, que solo fue propuesta y aprobada en el
+legislativo de la reforma laboral, que solo fue propuesta y aprobada en el
 segundo debate ante el Senado de la República, sin respetar la
 consecutividad e identidad flexible respecto del trámite legislativo surtido ante
 el Congreso.
@@ -651,7 +633,8 @@ introducción tardía de una materia autónoma y separable, sino el desarrollo
 de un asunto conocido y debatido durante el proceso de formación de la ley,
 con antecedente directo en una modificación introducida en el segundo
 debate ante la Cámara de Representantes.
-Dicha conclusión se fundamentó en que el aparte demandado: i) surtió una
+
+Dicha conclusión se fundamentó en que el aparte demandado: i) surtió una
 deliberación integral respecto de la materia atinente al trabajo penitenciario;
 ii) se armonizó con los temas tratados en el trámite del proyecto, que desde el
 proyecto inicial propendió por el establecimiento de garantías para el trabajo
@@ -668,6 +651,7 @@ proyecto de ley permitido por la aplicación del principio de consecutividad e
 identidad flexible y, por consiguiente, declaró la exequibilidad de la expresión
 por el cargo en mención.
 
+
 Sentencia C-321/26
 M.P. Carlos Camargo Assis
 Expediente D-17.233
@@ -677,33 +661,31 @@ prevista en el artículo 79 del Código General del Proceso no desconoce el
 artículo 83 de la Constitución Política, porque se trata de una presunción legal
 que admite prueba en contrario, exige la verificación judicial de la conducta
 y garantiza el derecho de defensa y contradicción.
+1. Norma demandada
 
+               “Ley 1564 de 2012                oposición o incidente, o a
+                     (julio 12)                 sabiendas se aleguen hechos
+       Diario Oficial No. 48.489 de 12 de       contrarios a la realidad.
+                  julio de 2012
+                                                2. Cuando se aduzcan calidades
+      Por medio de la cual se expide el         inexistentes.
+      Código General del Proceso y se
+          dictan otras disposiciones.           3. Cuando se utilice el proceso,
+                                                incidente o recurso para fines
+       EL CONGRESO DE LA REPÚBLICA              claramente     ilegales   o    con
+                                                propósitos dolosos o fraudulentos.
+                   DECRETA:
+                                                4. Cuando se obstruya, por acción
+                      (…)                       u omisión, la práctica de pruebas.
 
-1. Norma demandada
-
-               “Ley 1564 de 2012                 temeridad o mala      fe   en   los
-                     (julio 12)                  siguientes casos:
-       Diario Oficial No. 48.489 de 12 de
-                  julio de 2012                  1. Cuando sea manifiesta la
-                                                 carencia de fundamento legal de
-       Por medio de la cual se expide el         la demanda, excepción, recurso,
-       Código General del Proceso y se           oposición o incidente, o a
-           dictan otras disposiciones.           sabiendas se aleguen hechos
-                                                 contrarios a la realidad.
-       EL CONGRESO DE LA REPÚBLICA
-                                                 2. Cuando se aduzcan calidades
-                   DECRETA:                      inexistentes.
-
-                      (…)                        3. Cuando se utilice el proceso,
-                                                 incidente o recurso para fines
-      ARTÍCULO 79. TEMERIDAD O MALA              claramente     ilegales   o    con
-      FE. Se presume que ha existido             propósitos dolosos o fraudulentos.
-      4. Cuando se obstruya, por acción
-      u omisión, la práctica de pruebas.         6.      Cuando     se     hagan
-                                                 transcripciones     o       citas
-      5. Cuando por cualquier otro               deliberadamente inexactas”.
-      medio se entorpezca el desarrollo
-      normal y expedito del proceso.
+      ARTÍCULO 79. TEMERIDAD O MALA             5. Cuando por cualquier otro
+      FE. Se presume que ha existido            medio se entorpezca el desarrollo
+      temeridad o mala fe en los                normal y expedito del proceso.
+      siguientes casos:
+                                                6.      Cuando     se     hagan
+      1. Cuando sea manifiesta la               transcripciones     o       citas
+      carencia de fundamento legal de           deliberadamente inexactas”.
+      la demanda, excepción, recurso,
 
 2. Decisión
 
@@ -727,7 +709,7 @@ Como cuestiones previas, la Corte verificó que la demanda cumplía los
 requisitos de aptitud sustantiva. Además, concluyó que no era necesario
 integrar la unidad normativa con la totalidad del artículo 79, entre otras
 razones, porque la expresión acusada tiene un contenido normativo propio,
-en tanto define la técnica que eligió el Legislador en la materia, esto es, la
+en tanto define la técnica que eligió el Legislador en la materia, esto es, la
 inferencia de la temeridad o mala fe y el traslado de la carga de la prueba.
 
 En ese contexto, el problema jurídico consistió en determinar si la expresión “se
@@ -743,7 +725,7 @@ procesales de las partes, las presunciones legales y el principio de buena fe.
 Al abordar el fondo del asunto, la Sala precisó de manera general el alcance
 de la expresión demandada. Aclaró que la referencia a las causales del
 artículo 79 del CGP se hace mediante una interpretación sistemática, con el
-fin de comprender el contexto en el que opera la presunción, y no constituye
+fin de comprender el contexto en el que opera la presunción, y no constituye
 un pronunciamiento sobre su constitucionalidad.
 
 Con sustento en lo anterior, la Sala encontró que la expresión acusada respeta
@@ -772,7 +754,7 @@ escrutinio porque: (i) persigue finalidades constitucionalmente importantes -
 garantizar la lealtad, la probidad y la recta administración de justicia- y facilita
 la prueba del elemento subjetivo de la temeridad o mala fe, que de otra
 manera sería difícil de acreditar; (ii) es un medio conducente para
-desincentivar actuaciones contrarias a la lealtad procesal, y el traslado de la
+desincentivar actuaciones contrarias a la lealtad procesal, y el traslado de la
 carga probatoria es razonable, pues la parte o su apoderado son quienes
 conocen las razones de su propia conducta y están en mejor posición de
 explicarla; y (iii) no es evidentemente desproporcionada, porque la
@@ -788,7 +770,11 @@ una decisión motivada.
 
 En consecuencia, la Sala Plena declaró la exequibilidad de la expresión “se
 presume que”, contenida en el artículo 79 del CGP, por el cargo analizado.
-Paola Andrea Meneses Mosquera
+
+
+
+
+Paola Andrea Meneses Mosquera
 Presidenta
 Corte Constitucional de Colombia
 
