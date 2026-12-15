@@ -219,7 +219,7 @@ def capturar_con_alternas(p, base, fecha, alternas):
     for u in alternas:
         f = capturar(dict(p, url=u), base, fecha)
         probadas.append(u)
-        intentos.append(f"{urllib.parse.urlparse(u).hostname}: {f['estado']}")
+        intentos.append(f"{urllib.parse.urlparse(u).hostname}: {f['estado']}" + (f" ({f['nota'][:120]})" if f["nota"] else ""))
         if not con_texto(f):
             continue
         escribio = f
