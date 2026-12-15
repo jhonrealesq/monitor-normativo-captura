@@ -233,5 +233,65 @@ class Compuerta(unittest.TestCase):
             self.assertNotEqual(r.returncode, 0)
 
 
+class Alternas(unittest.TestCase):
+    """v1.13: fuentes oficiales alternas cuando la principal queda bloqueada, y listados compartidos sin descargar."""
+
+    def _fila(self, p, estado, sha=""):
+        return {"doc_id": p["doc_id"], "url": p["url"], "fecha_captura": "2026-12-15", "estado": estado, "sha256": sha,
+                "bytes": 0, "content_type": "", "archivo": "", "texto": "", "metodo_extraccion": "", "unidades": 0, "nota": ""}
+
+    def test_ley_agrega_sidn_y_no_repite(self):
+        p = {"doc_id": "ley-2624-2026-colombia", "url": "https://dapre.presidencia.gov.co/x.pdf"}
+        alt = captura.alternas_de(p, {"ley-2624-2026-colombia": ["https://sisjur.bogotajuridica.gov.co/a", "https://dapre.presidencia.gov.co/x.pdf"]})
+        self.assertEqual(alt[0], "https://sisjur.bogotajuridica.gov.co/a")
+        self.assertTrue(alt[-1].startswith("https://sidn.ramajudicial.gov.co/") and "Ley%202624%20de%202026" in alt[-1])
+        self.assertEqual(len(alt), 2)
+        self.assertEqual(captura.alternas_de({"doc_id": "decreto-1-2026-colombia", "url": "u"}, {}), [])
+
+    def test_alterna_gana_si_principal_bloqueada(self):
+        orig = captura.capturar
+        estados = {"https://dapre.presidencia.gov.co/x.pdf": ("bloqueado por protección anti-bots", ""),
+                   "https://a.gov.co/1": ("capturado con aviso", "s1"), "https://b.gov.co/2": ("capturado", "s2")}
+        llamadas = []
+
+        def falso(p, base, fecha):
+            llamadas.append(p["url"])
+            e, sha = estados[p["url"]]
+            return self._fila(p, e, sha)
+        captura.capturar = falso
+        try:
+            p = {"doc_id": "decreto-1-2026-colombia", "url": "https://dapre.presidencia.gov.co/x.pdf"}
+            f = captura.capturar_con_alternas(p, "/tmp", "2026-12-15", ["https://a.gov.co/1", "https://b.gov.co/2"])
+        finally:
+            captura.capturar = orig
+        self.assertEqual(f["estado"], "capturado")
+        self.assertEqual(f["url"], p["url"])  # la fila sigue identificada por la URL principal
+        self.assertEqual(f["url_fuente"], "https://b.gov.co/2")
+        self.assertIn("fuente oficial alterna", f["nota"])
+        self.assertEqual(f["alternas_probadas"], ["https://a.gov.co/1", "https://b.gov.co/2"])
+
+    def test_sin_alterna_util_queda_la_principal(self):
+        orig = captura.capturar
+        captura.capturar = lambda p, b, fe: self._fila(p, "bloqueado por robots.txt")
+        try:
+            f = captura.capturar_con_alternas({"doc_id": "d", "url": "https://x.gov.co/p"}, "/tmp", "2026-12-15", ["https://y.gov.co/q"])
+        finally:
+            captura.capturar = orig
+        self.assertEqual(f["estado"], "bloqueado por robots.txt")
+        self.assertIn("alternas: y.gov.co: bloqueado por robots.txt", f["nota"])
+        self.assertEqual(f["url_fuente"], "")
+
+    def test_listado_compartido_no_se_descarga(self):
+        import subprocess
+        sc = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "captura.py")
+        with tempfile.TemporaryDirectory() as d:
+            lista = "https://simi.concejodemedellin.gov.co/simi3/invitados/proyectos/proyectos.xhtml"
+            json.dump([{"doc_id": "pa-1", "url": lista}, {"doc_id": "pa-2", "url": lista}], open(os.path.join(d, "p.json"), "w"))
+            subprocess.run([sys.executable, sc, "--pendientes", os.path.join(d, "p.json"), "--dir", os.path.join(d, "cap"),
+                            "--fecha", "2026-12-15"], capture_output=True, text=True, check=True)
+            man = json.load(open(os.path.join(d, "cap", "manifiesto.json")))
+        self.assertEqual([m["estado"] for m in man], ["sin URL del documento"] * 2)
+
+
 if __name__ == "__main__":
     unittest.main()

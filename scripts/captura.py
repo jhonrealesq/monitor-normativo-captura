@@ -10,9 +10,19 @@ Por qué existe: la sesión de Claude y la tarea programada no pueden descargar 
 tiene salida y la lectura web devuelve citas de máximo 125 caracteres). Este script está pensado para GitHub Actions
 (`.github/workflows/captura.yml`) o para el computador del usuario.
 
+Fuentes alternas (v1.13): si la URL principal queda bloqueada, falla o da un PDF escaneado, se prueban en orden las
+URL oficiales alternas del documento: las de `alternas` en el pendiente, las de `alternas.json` (doc_id → [urls]) y,
+para las leyes, el PDF del SIDN de la Rama Judicial (URL predecible). Cada alterna pasa por los mismos controles
+(dominio oficial, robots.txt, página de bloqueo). La fila guarda `url` (la principal, la que identifica el pendiente),
+`url_fuente` (de dónde salió el texto) y `alternas_probadas`.
+
+URL compartida (v1.13): si varios pendientes traen la misma URL y no es un PDF (p. ej., el listado del SIMI del
+Concejo de Medellín), no se descarga: es un listado, no el documento. Queda «sin URL del documento» y la corrida del
+monitor debe enviar la URL propia de cada uno.
+
 Uso:
-  python3 captura.py --pendientes pendientes.json --dir capturas/ [--fecha 2026-11-05] [--max 20]
-  pendientes.json = [{"doc_id": "...", "url": "https://..."}]
+  python3 captura.py --pendientes pendientes.json --dir capturas/ [--alternas alternas.json] [--fecha 2026-11-05] [--max 20]
+  pendientes.json = [{"doc_id": "...", "url": "https://...", "alternas": ["https://..."] (opcional)}]
 Salida en capturas/: originales/<sha256>.<ext>, textos/<doc_id>.txt, por_doc/<doc_id>/{textos,relaciones,analisis}.json,
 manifiesto.json (acumulado).
 """
@@ -175,6 +185,60 @@ def capturar(p, base, fecha):
     return fila
 
 
+SIDN_LEY = "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%20{a}/Ley%20{n}%20de%20{a}.pdf"
+LEY_RE = re.compile(r"^ley-0*(\d+)-(\d{4})-colombia$")
+
+
+def alternas_de(p, tabla):
+    """URL oficiales alternas de un pendiente, en orden y sin repetir la principal."""
+    urls = list(p.get("alternas") or []) + list(tabla.get(p["doc_id"], []))
+    m = LEY_RE.match(p["doc_id"])
+    if m:
+        urls.append(SIDN_LEY.format(n=m.group(1), a=m.group(2)))
+    vistas, salida = {p["url"]}, []
+    for u in urls:
+        if u not in vistas:
+            vistas.add(u)
+            salida.append(u)
+    return salida
+
+
+def capturar_con_alternas(p, base, fecha, alternas):
+    """Captura la URL principal y, si no queda «capturado», prueba las alternas. Gana la primera captura limpia; si
+    solo hay capturas con aviso (p. ej., PDF escaneado), gana la primera de ellas; si no, queda la fila principal.
+    Cada captura con texto reescribe textos/<doc_id>.txt y por_doc/<doc_id>/: si la ganadora no fue la última en
+    escribir, se vuelve a capturar para que los archivos correspondan a la fila del manifiesto."""
+    principal = capturar(p, base, fecha)
+    probadas = []
+    principal.update(url_fuente=principal["url"] if principal["sha256"] else "", alternas_probadas=probadas)
+    if principal["estado"] == "capturado" or not alternas:
+        return principal
+    con_texto = lambda f: f["estado"].startswith("capturado")  # noqa: E731
+    ganadora, escribio, intentos = (principal if con_texto(principal) else None), \
+        (principal if con_texto(principal) else None), []
+    for u in alternas:
+        f = capturar(dict(p, url=u), base, fecha)
+        probadas.append(u)
+        intentos.append(f"{urllib.parse.urlparse(u).hostname}: {f['estado']}")
+        if not con_texto(f):
+            continue
+        escribio = f
+        f.update(url=p["url"], url_fuente=u, nota=(f"texto de fuente oficial alterna ({urllib.parse.urlparse(u).hostname}); "
+                                                   f"URL principal: {principal['estado']}. {f['nota']}").strip())
+        if f["estado"] == "capturado":
+            ganadora = f
+            break
+        ganadora = ganadora or f
+    if ganadora is None:
+        principal["nota"] = (principal["nota"] + " | alternas: " + "; ".join(intentos)).strip(" |")
+        return principal
+    if ganadora is not escribio:
+        rehecha = capturar(dict(p, url=ganadora["url_fuente"]), base, fecha)
+        ganadora.update({k: rehecha[k] for k in ("sha256", "bytes", "archivo", "texto", "unidades")})
+    ganadora["alternas_probadas"] = probadas
+    return ganadora
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--pendientes", required=True)
@@ -183,6 +247,7 @@ def main():
     a.add_argument("--max", type=int, default=20)
     a.add_argument("--revalidar-dias", type=int, default=30)
     a.add_argument("--reintento-dias", type=int, default=7)
+    a.add_argument("--alternas", default="", help="JSON {doc_id: [urls oficiales alternas]}")
     x = a.parse_args()
     os.makedirs(x.dir, exist_ok=True)
     man_p = os.path.join(x.dir, "manifiesto.json")
@@ -196,21 +261,44 @@ def main():
             ultimo[m["doc_id"]] = m
     hoy = datetime.date.fromisoformat(x.fecha)
 
+    tabla = {}
+    if x.alternas and os.path.exists(x.alternas):
+        tabla = {k: v for k, v in json.load(open(x.alternas, encoding="utf-8")).items() if not k.startswith("_")}
+
     def toca(p):
         u = ultimo.get(p["doc_id"])
         if not u or not u.get("fecha_captura"):
             return True
+        if not str(u.get("estado", "")).startswith("capturado") and set(alternas_de(p, tabla)) - set(u.get("alternas_probadas") or []):
+            return True  # hay una fuente alterna que aún no se probó: no espera el plazo de reintento
         dias = (hoy - datetime.date.fromisoformat(u["fecha_captura"])).days
         if str(u.get("estado", "")).startswith("capturado"):
             return u.get("url") != p["url"] or dias >= x.revalidar_dias
         return dias >= x.reintento_dias
 
     todos = json.load(open(x.pendientes, encoding="utf-8"))
+    por_url = {}
+    for p in todos:
+        por_url.setdefault(p["url"], set()).add(p["doc_id"])
+
+    def compartida(p):
+        return len(por_url[p["url"]]) > 1 and not urllib.parse.urlparse(p["url"]).path.lower().endswith(".pdf") \
+            and not alternas_de(p, tabla)
+
     pend = [p for p in todos if toca(p)][: x.max]
     print(f"{len(todos)} en la lista · {len(todos) - len([p for p in todos if toca(p)])} al día · {len(pend)} por capturar ahora")
     nuevas = []
     for p in pend:
-        f = capturar(p, x.dir, x.fecha)
+        if compartida(p):
+            f = {"doc_id": p["doc_id"], "url": p["url"], "fecha_captura": x.fecha, "estado": "sin URL del documento",
+                 "sha256": "", "bytes": 0, "content_type": "", "archivo": "", "texto": "", "metodo_extraccion": "",
+                 "unidades": 0, "url_fuente": "", "alternas_probadas": [],
+                 "nota": f"la URL es un listado que comparten {len(por_url[p['url']])} registros: no se descarga; "
+                         "la corrida del monitor debe enviar la URL propia del documento"}
+            nuevas.append(f)
+            print(f"{f['estado']:20} {f['doc_id'][:50]}")
+            continue
+        f = capturar_con_alternas(p, x.dir, x.fecha, alternas_de(p, tabla))
         if f.get("sha256") and (f["doc_id"], f["sha256"]) in hechos:
             f["nota"] = (f["nota"] + " | sin cambios desde la captura anterior").strip(" |")
         nuevas.append(f)

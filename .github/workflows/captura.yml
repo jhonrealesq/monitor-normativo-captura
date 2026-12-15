@@ -6,7 +6,7 @@
 name: captura
 on:
   push:
-    paths: ["pendientes.json"]
+    paths: ["pendientes.json", "alternas.json"]
   schedule:
     - cron: "20 10,22 * * *"
   workflow_dispatch: {}
@@ -29,7 +29,7 @@ jobs:
       - name: Pruebas
         run: cd tests && python3 -m unittest -v test_captura test_grafo test_integridad
       - name: Captura
-        run: python3 scripts/captura.py --pendientes pendientes.json --dir capturas --max 25
+        run: python3 scripts/captura.py --pendientes pendientes.json --alternas alternas.json --dir capturas --max 25
       - name: Corpus
         run: python3 scripts/corpus.py --capturas capturas --salida-dir capturas/corpus
       - name: Guardar

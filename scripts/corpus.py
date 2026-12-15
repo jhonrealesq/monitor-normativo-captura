@@ -69,7 +69,7 @@ def construir(capturas, previo_dir=None):
         filas.append({"doc_id": d, "sha256": m["sha256"], "fecha_captura": m["fecha_captura"], "metodo": m.get("metodo_extraccion", ""),
                       "unidades": len(unidades), "articulos": sum(1 for u in unidades if u["unidad"].startswith("Artículo") and "parágrafo" not in u["unidad"]),
                       "caracteres": chars, "notas_vigencia": sum(len(u["notas_vigencia"]) for u in unidades),
-                      "estado": m["estado"], "aviso": m.get("nota", ""), "url": m["url"], "archivo": m.get("archivo", ""), "clave": doc_key(d)})
+                      "estado": m["estado"], "aviso": m.get("nota", ""), "url": m.get("url_fuente") or m["url"], "archivo": m.get("archivo", ""), "clave": doc_key(d)})
         anterior = None
         if previo_dir:
             pp = os.path.join(previo_dir, doc_key(d) + ".json")
@@ -80,7 +80,7 @@ def construir(capturas, previo_dir=None):
                                 "unidades": [{"unidad": u["unidad"], "hash": u["hash"], "texto": u["texto"]} for u in prev.get("unidades", [])]}
                 elif prev.get("anterior"):
                     anterior = prev["anterior"]
-        meta = {"doc_id": d, "sha256": m["sha256"], "url": m["url"], "fecha_captura": m["fecha_captura"],
+        meta = {"doc_id": d, "sha256": m["sha256"], "url": m.get("url_fuente") or m["url"], "fecha_captura": m["fecha_captura"],
                 "metodo": m.get("metodo_extraccion", ""), "aviso": m.get("nota", ""), "anterior": anterior}
         # partes de tamaño acotado
         partes, actual, tam = [], [], 0
