@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "id": "rel-59547c3dd5d2",
+  "origen_id": "decreto-473-2026-bogota-alcaldia-mayor-de-bogota",
+  "destino_id": "",
+  "destino_ref": "Decreto Ley 1421 de 1993",
+  "parte": "el artículo 53",
+  "tipo": "Adiciona",
+  "fragmento": "la Secretaría Jurídica Distrital otorgará visto bueno para la radicación final del proyecto regulatorio. c. Firmas. Los proyectos deberán ser suscritos únicamente por el/la Alcalde/sa Mayor y por el/los secretario/s de despacho y/o director/es de departamento administrativo que, de conformidad con el artículo 53 del Decreto Ley 1421 de 1993",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=194728",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 4 del texto capturado (hash 16c2ce4e8b94f280)."
+ },
+ {
+  "id": "rel-0d8225d5e985",
+  "origen_id": "decreto-473-2026-bogota-alcaldia-mayor-de-bogota",
+  "destino_id": "",
+  "destino_ref": "Resolución 104 de 2018",
+  "parte": "",
+  "tipo": "Adiciona",
+  "fragmento": "me a lo previsto en el artículo 7 de la Ley 962 de 2005, los artículos 3 y 65 del Código de Procedimiento Administrativo y de lo Contencioso Administrativo, la Resolución 104 de 2018",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=194728",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 4 del texto capturado (hash 16c2ce4e8b94f280)."
+ }
+]
