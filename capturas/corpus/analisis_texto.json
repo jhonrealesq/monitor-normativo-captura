@@ -912,6 +912,42 @@
   "nota": "Regla literal; la fecha de entrada en vigencia no se infiere."
  },
  {
+  "id": "an-b08ea52156fb",
+  "doc_id": "ley-2640-2026-colombia",
+  "tipo": "Regla de vigencia",
+  "valor": "Artículo 14",
+  "fragmento": "regirán exclusivamente por dicho artículo",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202640%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Regla literal; la fecha de entrada en vigencia no se infiere."
+ },
+ {
+  "id": "an-1883b2dd7f1b",
+  "doc_id": "ley-2640-2026-colombia",
+  "tipo": "Regla de vigencia",
+  "valor": "Artículo 24",
+  "fragmento": "regirá por lo dispuesto en esta ley y la representantes de diversos sectores de la sociedad civil, cuando a su regulación operativa y logística dispuesta por el gobie",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202640%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Regla literal; la fecha de entrada en vigencia no se infiere."
+ },
+ {
+  "id": "an-dde030f555c1",
+  "doc_id": "ley-2640-2026-colombia",
+  "tipo": "Regla de vigencia",
+  "valor": "Artículo 25",
+  "fragmento": "rige a partir de su publicación y estará adolescentes reincorporados y entregados al Instituto Colombiano de vigente por cuatro años",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202640%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Regla literal; la fecha de entrada en vigencia no se infiere."
+ },
+ {
   "id": "an-2c9aaa5df70d",
   "doc_id": "ordenanza-33-2026-antioquia-asamblea-de-antioquia",
   "tipo": "Regla de vigencia",
