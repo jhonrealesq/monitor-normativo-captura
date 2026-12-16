@@ -31,17 +31,17 @@
  },
  {
   "doc_id": "acuerdo-724-s-f-bogota-concejo-de-bogota",
-  "sha256": "3b2b1ce54b2a6672a39c144aaf2c8eb4356917b469b9e35d6ca150bf396d040b",
-  "fecha_captura": "2026-11-15",
+  "sha256": "a0183cd65e78ef2aced56954753cef0660aa17aaf64fe88e32b59e13884c5b6c",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
-  "caracteres": 6802,
+  "caracteres": 6760,
   "notas_vigencia": 0,
   "estado": "capturado",
   "aviso": "",
   "url": "https://bogota.gov.co/mi-ciudad/hacienda/alivios-del-60-en-intereses-de-impuestos-y-multas-transito-en-bogota",
-  "archivo": "originales/3b2b1ce54b2a6672a39c144aaf2c8eb4356917b469b9e35d6ca150bf396d040b.html",
+  "archivo": "originales/a0183cd65e78ef2aced56954753cef0660aa17aaf64fe88e32b59e13884c5b6c.html",
   "clave": "acuerdo-724-s-f-bogota-concejo-de-bogota"
  },
  {
@@ -331,8 +331,8 @@
  },
  {
   "doc_id": "circular-202660000150-s-f-medellin-alcaldia-de-medellin",
-  "sha256": "1762e2ef35a28eefd31c445387f867a2d2c3c96a6231174c8954dc037e342b7e",
-  "fecha_captura": "2026-11-15",
+  "sha256": "0e8682e0c5ad8c700dbe550a7c5e2d7a22ed68991025e3e21faec3ee06239b8b",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -341,7 +341,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5952",
-  "archivo": "originales/1762e2ef35a28eefd31c445387f867a2d2c3c96a6231174c8954dc037e342b7e.html",
+  "archivo": "originales/0e8682e0c5ad8c700dbe550a7c5e2d7a22ed68991025e3e21faec3ee06239b8b.html",
   "clave": "circular-202660000150-s-f-medellin-alcaldia-de-medellin"
  },
  {
@@ -556,8 +556,8 @@
  },
  {
   "doc_id": "decreto-2356-2026-medellin-alcaldia-de-medellin",
-  "sha256": "60c58f9a650daa3c9442f760ede279491bea3e4d3b81698698026658e41f64f9",
-  "fecha_captura": "2026-11-15",
+  "sha256": "bbfe0744559d670267ed969de1aba48dd00873c15b4d6f00f298cbe5145ea303",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -566,7 +566,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5970",
-  "archivo": "originales/60c58f9a650daa3c9442f760ede279491bea3e4d3b81698698026658e41f64f9.html",
+  "archivo": "originales/bbfe0744559d670267ed969de1aba48dd00873c15b4d6f00f298cbe5145ea303.html",
   "clave": "decreto-2356-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -931,8 +931,8 @@
  },
  {
   "doc_id": "providencia-sep-136-2026-2026-colombia-corte-suprema-de-justicia",
-  "sha256": "5b8274c7ec9b8b58c5903d30e6190ab77bd1dad9274a79399eed2b898015763f",
-  "fecha_captura": "2026-11-15",
+  "sha256": "4753cef6121fa4dbe3beb05ccd40c1e8783932fddd20e11ae9bf82949a43cfd7",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -941,7 +941,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://cortesuprema.gov.co/la-sala-especial-de-primera-instancia-impuso-una-pena-de-48-meses-de-prision-a-exmagistrado-del-consejo-seccional-de-la-judicatura-por-prevaricato-por-accion/",
-  "archivo": "originales/5b8274c7ec9b8b58c5903d30e6190ab77bd1dad9274a79399eed2b898015763f.html",
+  "archivo": "originales/4753cef6121fa4dbe3beb05ccd40c1e8783932fddd20e11ae9bf82949a43cfd7.html",
   "clave": "providencia-sep-136-2026-2026-colombia-corte-suprema-de-justicia"
  },
  {
@@ -1036,8 +1036,8 @@
  },
  {
   "doc_id": "proyecto-de-acuerdo-022-2026-s-f-envigado-concejo-de-envigado",
-  "sha256": "9065604c348265d0ddcbe6a1fe5ac77db6f306be2a88173066ee0e45df1f7e4b",
-  "fecha_captura": "2026-11-15",
+  "sha256": "28c59c17db98f866724be08194bb170862f6d5908d41b09ef35113b22deab754",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1046,13 +1046,13 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.concejoenvigado.gov.co/proyectos_de_acuerdo/proyecto-de-acuerdo-022-de-2026/",
-  "archivo": "originales/9065604c348265d0ddcbe6a1fe5ac77db6f306be2a88173066ee0e45df1f7e4b.html",
+  "archivo": "originales/28c59c17db98f866724be08194bb170862f6d5908d41b09ef35113b22deab754.html",
   "clave": "proyecto-de-acuerdo-022-2026-s-f-envigado-concejo-de-envigado"
  },
  {
   "doc_id": "proyecto-de-acuerdo-026-2026-s-f-envigado-concejo-de-envigado",
-  "sha256": "066ad73206fab44b29e07a36b4681efdc9e74a1d3e4c1ec2cc5eb1431d2484f0",
-  "fecha_captura": "2026-11-15",
+  "sha256": "ad872cde3f41044ebc16c701e2a55b3793973cbbec50e6cb9dccb93e150517b8",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1061,7 +1061,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.concejoenvigado.gov.co/proyectos_de_acuerdo/proyecto-de-acuerdo-026-de-2026/",
-  "archivo": "originales/066ad73206fab44b29e07a36b4681efdc9e74a1d3e4c1ec2cc5eb1431d2484f0.html",
+  "archivo": "originales/ad872cde3f41044ebc16c701e2a55b3793973cbbec50e6cb9dccb93e150517b8.html",
   "clave": "proyecto-de-acuerdo-026-2026-s-f-envigado-concejo-de-envigado"
  },
  {
@@ -1081,8 +1081,8 @@
  },
  {
   "doc_id": "proyecto-de-acuerdo-034-2026-s-f-envigado-concejo-de-envigado",
-  "sha256": "5ee46d637577732a008dcbc55b48418195e0731420f92c41bfd239180089b315",
-  "fecha_captura": "2026-11-15",
+  "sha256": "d18ac59f9d83729f16d327030b260dda32f1ecb20cced175e8fa79ca863a15bc",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1091,13 +1091,13 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.concejoenvigado.gov.co/proyectos_de_acuerdo/proyecto-de-acuerdo-034-de-2026/",
-  "archivo": "originales/5ee46d637577732a008dcbc55b48418195e0731420f92c41bfd239180089b315.html",
+  "archivo": "originales/d18ac59f9d83729f16d327030b260dda32f1ecb20cced175e8fa79ca863a15bc.html",
   "clave": "proyecto-de-acuerdo-034-2026-s-f-envigado-concejo-de-envigado"
  },
  {
   "doc_id": "proyecto-de-acuerdo-036-2026-s-f-envigado-concejo-de-envigado",
-  "sha256": "b3449f95211f5852a84cbf313b3734269571dc900d5453cd7e7e97f99481136b",
-  "fecha_captura": "2026-11-15",
+  "sha256": "412e10bd16eef3e33ff751fd39c74182747870b4c812f86ae93a579960e8a049",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1106,7 +1106,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.concejoenvigado.gov.co/proyectos_de_acuerdo/proyecto-de-acuerdo-036-de-2026/",
-  "archivo": "originales/b3449f95211f5852a84cbf313b3734269571dc900d5453cd7e7e97f99481136b.html",
+  "archivo": "originales/412e10bd16eef3e33ff751fd39c74182747870b4c812f86ae93a579960e8a049.html",
   "clave": "proyecto-de-acuerdo-036-2026-s-f-envigado-concejo-de-envigado"
  },
  {
@@ -1126,8 +1126,8 @@
  },
  {
   "doc_id": "proyecto-de-acuerdo-042-2026-s-f-envigado-concejo-de-envigado",
-  "sha256": "e487398d897b9051c364573c0189ec84cf187f386c020d688edc455aeb79250c",
-  "fecha_captura": "2026-11-15",
+  "sha256": "682d93a8fec52d95fb7aa310beaace0ab60115883a56a38f924f69dbd0d7056c",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1136,7 +1136,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.concejoenvigado.gov.co/proyectos_de_acuerdo/proyecto-de-acuerdo-042-de-2026/",
-  "archivo": "originales/e487398d897b9051c364573c0189ec84cf187f386c020d688edc455aeb79250c.html",
+  "archivo": "originales/682d93a8fec52d95fb7aa310beaace0ab60115883a56a38f924f69dbd0d7056c.html",
   "clave": "proyecto-de-acuerdo-042-2026-s-f-envigado-concejo-de-envigado"
  },
  {
@@ -1682,14 +1682,14 @@
  {
   "doc_id": "proyecto-de-ley-401-2026c-280-2026s-s-f-colombia-congreso-de-la-republica",
   "sha256": "574e34c6175a334c70817f5b0b2ee24e1af6398f149d86b249271347fff0c2b3",
-  "fecha_captura": "2026-11-15",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 1,
   "articulos": 0,
   "caracteres": 15574,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.senado.gov.co/index.php/documentos/senado-prensa/agenda-legislativa-actual/9671-agenda-legislativa-del-19-al-23-de-octubre-de-2026",
   "archivo": "originales/574e34c6175a334c70817f5b0b2ee24e1af6398f149d86b249271347fff0c2b3.pdf",
   "clave": "proyecto-de-ley-401-2026c-280-2026s-s-f-colombia-congreso-de-la-republica"
@@ -1876,8 +1876,8 @@
  },
  {
   "doc_id": "proyecto-de-ley-aaadd496-2026-colombia-congreso-de-la-republica",
-  "sha256": "be0276010834c42ba813c80005ce16fd54e34b05f685dd2a6a271ef07ce1bb49",
-  "fecha_captura": "2026-11-15",
+  "sha256": "8d0706a10cdb6711e6ecfd1dbdb5ec1007e423896e14bbba2fa4c84fcf8f79fc",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1886,7 +1886,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7659-proponen-bajar-el-iva-del-19-al-10-por-ciento-en-tiquetes-y-alojamientos-de-zonas-afectadas-por-el-terremoto",
-  "archivo": "originales/be0276010834c42ba813c80005ce16fd54e34b05f685dd2a6a271ef07ce1bb49.html",
+  "archivo": "originales/8d0706a10cdb6711e6ecfd1dbdb5ec1007e423896e14bbba2fa4c84fcf8f79fc.html",
   "clave": "proyecto-de-ley-aaadd496-2026-colombia-congreso-de-la-republica"
  },
  {
@@ -2026,17 +2026,17 @@
  },
  {
   "doc_id": "resolucion-0349-s-f-colombia-ministerio-de-agricultura-y",
-  "sha256": "703f0c2ecfd66703d06a91fd2a60794a159c2a7a03ce3e579f8717debc6bf8f5",
-  "fecha_captura": "2026-11-15",
+  "sha256": "a6e907d9840578e0d3f11a5e7067f6cc0f30da40cb30fd5a89673a5d5058037a",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
-  "caracteres": 1752,
+  "caracteres": 1757,
   "notas_vigencia": 0,
   "estado": "capturado",
   "aviso": "",
   "url": "https://upra.gov.co/es-co/sala-de-prensa/noticias/ministerio-agricultura-paso-liberar-zonas-agricolas-derogar-areas-produccion-alimentos-appa-municipios-sur-guajira",
-  "archivo": "originales/703f0c2ecfd66703d06a91fd2a60794a159c2a7a03ce3e579f8717debc6bf8f5.html",
+  "archivo": "originales/a6e907d9840578e0d3f11a5e7067f6cc0f30da40cb30fd5a89673a5d5058037a.html",
   "clave": "resolucion-0349-s-f-colombia-ministerio-de-agricultura-y"
  },
  {
@@ -2161,8 +2161,8 @@
  },
  {
   "doc_id": "resolucion-202650083555-2026-medellin-alcaldia-de-medellin",
-  "sha256": "4437ada405f76ecddeb7b3ccaee009b2cac0dfde6c03781257492928fe62b299",
-  "fecha_captura": "2026-11-15",
+  "sha256": "2d19e2ebba3354f29e46b94a48bdf1742ee593184c30a1c63e4ed5bd32317036",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -2171,7 +2171,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5967",
-  "archivo": "originales/4437ada405f76ecddeb7b3ccaee009b2cac0dfde6c03781257492928fe62b299.html",
+  "archivo": "originales/2d19e2ebba3354f29e46b94a48bdf1742ee593184c30a1c63e4ed5bd32317036.html",
   "clave": "resolucion-202650083555-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -2717,14 +2717,14 @@
  {
   "doc_id": "sentencia-su-su-334-26-s-f-colombia-corte-constitucional",
   "sha256": "dcd34152265c0929fbe2c2e5340af92fac142fbb8f4a4ec30dd16d9ef03680e0",
-  "fecha_captura": "2026-11-15",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 25,
   "articulos": 16,
   "caracteres": 218102,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.corteconstitucional.gov.co/comunicados/comunicado-32-octubre-14-y-15-de-2026.pdf",
   "archivo": "originales/dcd34152265c0929fbe2c2e5340af92fac142fbb8f4a4ec30dd16d9ef03680e0.pdf",
   "clave": "sentencia-su-su-334-26-s-f-colombia-corte-constitucional"
