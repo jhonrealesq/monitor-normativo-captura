@@ -121,8 +121,8 @@
  },
  {
   "doc_id": "acuerdo-pp-2027-comunas-2026-medellin-alcaldia-de-medellin",
-  "sha256": "1e0b02da9c4f16997d9c505a99487e22d7d023d8db14f923384b4a58498e1e82",
-  "fecha_captura": "2026-11-15",
+  "sha256": "018c430e96acacce100129ba375ef4785a935a1c5a2d4c23fd767c4a050a0482",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -131,7 +131,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5953",
-  "archivo": "originales/1e0b02da9c4f16997d9c505a99487e22d7d023d8db14f923384b4a58498e1e82.html",
+  "archivo": "originales/018c430e96acacce100129ba375ef4785a935a1c5a2d4c23fd767c4a050a0482.html",
   "clave": "acuerdo-pp-2027-comunas-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -317,14 +317,14 @@
  {
   "doc_id": "circular-103-2026-colombia-superintendencia-de-la-economia",
   "sha256": "4f56e915a0eeeb6fa6977f090093a4d25f2a7c9259307a8a7787e8eda94a3584",
-  "fecha_captura": "2026-11-15",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 2,
   "articulos": 0,
   "caracteres": 55483,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.supersolidaria.gov.co/sites/default/files/data/20261007_circular_externa_103.pdf",
   "archivo": "originales/4f56e915a0eeeb6fa6977f090093a4d25f2a7c9259307a8a7787e8eda94a3584.pdf",
   "clave": "circular-103-2026-colombia-superintendencia-de-la-economia"
@@ -346,8 +346,8 @@
  },
  {
   "doc_id": "circular-med-2026-60-000001-2026-medellin-alcaldia-de-medellin",
-  "sha256": "7af8fc3de8aa5b4ce0d7d6e77f19907859bf3eed36f9c8fa7381cf8ed5c51f09",
-  "fecha_captura": "2026-11-15",
+  "sha256": "c1fce5477c889ba9731f8961b5d5af2e42c09b28ab7dcd7eb0720f94349fc871",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -356,7 +356,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5958",
-  "archivo": "originales/7af8fc3de8aa5b4ce0d7d6e77f19907859bf3eed36f9c8fa7381cf8ed5c51f09.html",
+  "archivo": "originales/c1fce5477c889ba9731f8961b5d5af2e42c09b28ab7dcd7eb0720f94349fc871.html",
   "clave": "circular-med-2026-60-000001-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -511,8 +511,8 @@
  },
  {
   "doc_id": "decreto-2347-2026-medellin-alcaldia-de-medellin",
-  "sha256": "2add99cea88b99e8f47f8e16d80cc6db3f0fb09159194bf1a2e528909f62d509",
-  "fecha_captura": "2026-11-15",
+  "sha256": "14feafcfc7c6f0c49bec3a2021be3e52b853b1823ac327557a021c5fcb2ef3ac",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -521,13 +521,13 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5961",
-  "archivo": "originales/2add99cea88b99e8f47f8e16d80cc6db3f0fb09159194bf1a2e528909f62d509.html",
+  "archivo": "originales/14feafcfc7c6f0c49bec3a2021be3e52b853b1823ac327557a021c5fcb2ef3ac.html",
   "clave": "decreto-2347-2026-medellin-alcaldia-de-medellin"
  },
  {
   "doc_id": "decreto-2349-2026-medellin-alcaldia-de-medellin",
-  "sha256": "bb6961b2216a1cec537634e0910153261d74928d43e621a1c889333d679ca3e5",
-  "fecha_captura": "2026-11-15",
+  "sha256": "cd32a34658f14d0f26ee87e96b5e6a7e0a029d2bdc1b87552747562dcf6ee091",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -536,7 +536,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5971",
-  "archivo": "originales/bb6961b2216a1cec537634e0910153261d74928d43e621a1c889333d679ca3e5.html",
+  "archivo": "originales/cd32a34658f14d0f26ee87e96b5e6a7e0a029d2bdc1b87552747562dcf6ee091.html",
   "clave": "decreto-2349-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -827,14 +827,14 @@
  {
   "doc_id": "providencia-05001233300020180117700-2026-antioquia-tribunal-administrativo-de-antioquia",
   "sha256": "8c0d50ec42eab0f1a4ba9b16e1f223986d13ebf161cbdb8b9e3054119fbe87d8",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 3,
   "articulos": 0,
   "caracteres": 107445,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://taa.gov.co/wp-content/uploads/Boletin-Edicion-7-2026_compressed.pdf",
   "archivo": "originales/8c0d50ec42eab0f1a4ba9b16e1f223986d13ebf161cbdb8b9e3054119fbe87d8.pdf",
   "clave": "providencia-05001233300020180117700-2026-antioquia-tribunal-administrativo-de-antioquia"
@@ -857,14 +857,14 @@
  {
   "doc_id": "providencia-05001333302020210000801-2026-antioquia-tribunal-administrativo-de-antioquia",
   "sha256": "8c0d50ec42eab0f1a4ba9b16e1f223986d13ebf161cbdb8b9e3054119fbe87d8",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 3,
   "articulos": 0,
   "caracteres": 107445,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://taa.gov.co/wp-content/uploads/Boletin-Edicion-7-2026_compressed.pdf",
   "archivo": "originales/8c0d50ec42eab0f1a4ba9b16e1f223986d13ebf161cbdb8b9e3054119fbe87d8.pdf",
   "clave": "providencia-05001333302020210000801-2026-antioquia-tribunal-administrativo-de-antioquia"
@@ -886,8 +886,8 @@
  },
  {
   "doc_id": "providencia-6781a8d1-2026-colombia-corte-suprema-de-justicia",
-  "sha256": "7b65f271d6a8058a8695d81faf7735d595dce476453d77fc0d0394bbd3dee064",
-  "fecha_captura": "2026-11-15",
+  "sha256": "1271fbff456b10807b2c32cadbd89ab3e3c951d375fccbbadec9b8f4f557e9aa",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -896,13 +896,13 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://cortesuprema.gov.co/la-sala-especial-de-primera-instancia-condeno-al-senador-wilmer-carrillo-a-mas-de-ocho-anos-de-prision-por-irregularidades-un-contrato-vial/",
-  "archivo": "originales/7b65f271d6a8058a8695d81faf7735d595dce476453d77fc0d0394bbd3dee064.html",
+  "archivo": "originales/1271fbff456b10807b2c32cadbd89ab3e3c951d375fccbbadec9b8f4f557e9aa.html",
   "clave": "providencia-6781a8d1-2026-colombia-corte-suprema-de-justicia"
  },
  {
   "doc_id": "providencia-829cf806-2026-antioquia-corte-suprema-de-justicia",
-  "sha256": "6f044e3e738afcf7c57db26fb6fd6d2059fd826a219520d35008b187d6a4df4d",
-  "fecha_captura": "2026-11-15",
+  "sha256": "68fe145a2da6b8944c68581ad0f7d9904ea9df55ac49a5e57e3f3badbe0e367a",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -911,7 +911,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://cortesuprema.gov.co/la-sala-especial-de-primera-instancia-absolvio-al-exgobernador-de-antioquia-anibal-gaviria-correa-de-dos-delitos-relacionados-con-la-contratacion-de-obras-en-la-troncal-de-la-paz/",
-  "archivo": "originales/6f044e3e738afcf7c57db26fb6fd6d2059fd826a219520d35008b187d6a4df4d.html",
+  "archivo": "originales/68fe145a2da6b8944c68581ad0f7d9904ea9df55ac49a5e57e3f3badbe0e367a.html",
   "clave": "providencia-829cf806-2026-antioquia-corte-suprema-de-justicia"
  },
  {
@@ -2011,8 +2011,8 @@
  },
  {
   "doc_id": "resolucion-026789-2026-colombia-ministerio-de-educacion-nacional",
-  "sha256": "38391e7a727bd63fccac1ce6582d641c95b8b03306bacddafbb7acad4e328f86",
-  "fecha_captura": "2026-11-15",
+  "sha256": "f32a8b76a1aff621f8a8cdc92969487f0c79d0855e7660d97a40aa2c362bd741",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -2021,7 +2021,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.mineducacion.gov.co/portal/salaprensa/Comunicados/431039:MinEducacion-fija-el-calendario-de-traslados-de-docentes-y-directivos-con-derechos-de-carrera-para-el-ano-escolar-2027",
-  "archivo": "originales/38391e7a727bd63fccac1ce6582d641c95b8b03306bacddafbb7acad4e328f86.html",
+  "archivo": "originales/f32a8b76a1aff621f8a8cdc92969487f0c79d0855e7660d97a40aa2c362bd741.html",
   "clave": "resolucion-026789-2026-colombia-ministerio-de-educacion-nacional"
  },
  {
@@ -2146,8 +2146,8 @@
  },
  {
   "doc_id": "resolucion-202650081750-2026-medellin-alcaldia-de-medellin",
-  "sha256": "634220289cafa6d62f55bb38cede9b629f00917afa569095ab92ba9a25e81d42",
-  "fecha_captura": "2026-11-15",
+  "sha256": "fd0d953a3c5898a43c863c333c9cf3b71b6f71a1b184a82865a458ea277735bc",
+  "fecha_captura": "2026-12-16",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -2156,7 +2156,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5960",
-  "archivo": "originales/634220289cafa6d62f55bb38cede9b629f00917afa569095ab92ba9a25e81d42.html",
+  "archivo": "originales/fd0d953a3c5898a43c863c333c9cf3b71b6f71a1b184a82865a458ea277735bc.html",
   "clave": "resolucion-202650081750-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -2492,14 +2492,14 @@
  {
   "doc_id": "sentencia-c-c-318-26-2026-colombia-corte-constitucional",
   "sha256": "0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 5,
   "articulos": 4,
   "caracteres": 40177,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.corteconstitucional.gov.co/comunicados/comunicado-31-septiembre-30-de-2026.pdf",
   "archivo": "originales/0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56.pdf",
   "clave": "sentencia-c-c-318-26-2026-colombia-corte-constitucional"
@@ -2507,14 +2507,14 @@
  {
   "doc_id": "sentencia-c-c-320-26-2026-colombia-corte-constitucional",
   "sha256": "0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 5,
   "articulos": 4,
   "caracteres": 40177,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.corteconstitucional.gov.co/comunicados/comunicado-31-septiembre-30-de-2026.pdf",
   "archivo": "originales/0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56.pdf",
   "clave": "sentencia-c-c-320-26-2026-colombia-corte-constitucional"
@@ -2522,14 +2522,14 @@
  {
   "doc_id": "sentencia-c-c-321-26-2026-colombia-corte-constitucional",
   "sha256": "0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 5,
   "articulos": 4,
   "caracteres": 40177,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.corteconstitucional.gov.co/comunicados/comunicado-31-septiembre-30-de-2026.pdf",
   "archivo": "originales/0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56.pdf",
   "clave": "sentencia-c-c-321-26-2026-colombia-corte-constitucional"
@@ -2702,14 +2702,14 @@
  {
   "doc_id": "sentencia-su-su-319-26-2026-colombia-corte-constitucional",
   "sha256": "0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-16",
   "metodo": "pdftotext -layout",
   "unidades": 5,
   "articulos": 4,
   "caracteres": 40177,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.corteconstitucional.gov.co/comunicados/comunicado-31-septiembre-30-de-2026.pdf",
   "archivo": "originales/0c5e3dfc0881b89fd6752ff4cf392e2c098fb10a55ac5b10a4d67dec729d9e56.pdf",
   "clave": "sentencia-su-su-319-26-2026-colombia-corte-constitucional"
