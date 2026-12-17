@@ -1,0 +1,30 @@
+[
+ {
+  "id": "rel-bbe2312b5997",
+  "origen_id": "ley-2633-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 1801 de 2016",
+  "parte": "el Parágrafo 2°. Será deber de cada establecimiento de comercio abierto artículo 88",
+  "tipo": "Modifica",
+  "fragmento": "Artículo 1°. Objeto. La presente ley tiene por objeto modificar el Parágrafo 2°. Será deber de cada establecimiento de comercio abierto artículo 88 de la Ley 1801 de 2016",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202633%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 1 del texto capturado (hash a91f2b2764ae56f6)."
+ },
+ {
+  "id": "rel-7b2375dbb57e",
+  "origen_id": "ley-2633-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 1801 de 2016",
+  "parte": "Artículo 2°. Modifíquese el artículo 88",
+  "tipo": "Modifica",
+  "fragmento": "Artículo 2°. Modifíquese el artículo 88 de la Ley 1801 de 2016",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202633%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 2 del texto capturado (hash 0c92b468e24b8be0)."
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "rel-8bd5c2755b1c",
+  "origen_id": "ley-2635-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 769 de 2002",
+  "parte": "Artículo 5º. Modifiquese el artículo 60",
+  "tipo": "Modifica",
+  "fragmento": "Artículo 5º. Modifiquese el artículo 60 de la Ley 769 de 2002",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202635%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 5 del texto capturado (hash b216a4157cf6836a)."
+ },
+ {
+  "id": "rel-b5ea4f1303ff",
+  "origen_id": "ley-2635-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 975 de 2005",
+  "parte": "el artículo 61",
+  "tipo": "Reglamenta",
+  "fragmento": "dentro de los seis (6) autodefensas son grupos armados organizado al margen de la ley. meses siguientes a la promulgación de esta ley, los criterios técnicos y Que el artículo 61 de la Ley 975 de 2005",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202635%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 6 del texto capturado (hash c7e1e72b5fdfb471)."
+ }
+]

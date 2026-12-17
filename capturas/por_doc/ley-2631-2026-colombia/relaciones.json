@@ -1,0 +1,58 @@
+[
+ {
+  "id": "rel-50a8734d449d",
+  "origen_id": "ley-2631-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 1828",
+  "parte": "Artículo 3º. Modifíquese el literal j) del artículo 8°",
+  "tipo": "Modifica",
+  "fragmento": "Artículo 3º. Modifíquese el literal j) del artículo 8° de la Ley 1828",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202631%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 3 del texto capturado (hash 6d3dd4a1f983a494)."
+ },
+ {
+  "id": "rel-f4590dce6aff",
+  "origen_id": "ley-2631-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 5",
+  "parte": "Parágrafo. La mesa directiva del Congreso de la República propiciará, contenidas en el artículo 131",
+  "tipo": "Reglamenta",
+  "fragmento": "garantizando su transparencia y Parágrafo. El reporte de las actividades o actuaciones relacionadas promoviendo una participación activa en el proceso político. con la función electoral se realizará de conformidad con las disposiciones Parágrafo. La mesa directiva del Congreso de la República propiciará, contenidas en el artículo 131 de la Ley 5",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202631%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 5 del texto capturado (hash 646593474875b0f7)."
+ },
+ {
+  "id": "rel-7c9aac2a917b",
+  "origen_id": "ley-2631-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 5",
+  "parte": "Parágrafo. La mesa directiva del Congreso de la República propiciará, contenidas en el artículo 131",
+  "tipo": "Adiciona",
+  "fragmento": "garantizando su transparencia y Parágrafo. El reporte de las actividades o actuaciones relacionadas promoviendo una participación activa en el proceso político. con la función electoral se realizará de conformidad con las disposiciones Parágrafo. La mesa directiva del Congreso de la República propiciará, contenidas en el artículo 131 de la Ley 5",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202631%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 5 del texto capturado (hash 646593474875b0f7)."
+ },
+ {
+  "id": "rel-7572d72d262d",
+  "origen_id": "ley-2631-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 418 de 1997",
+  "parte": "el artículo 8º",
+  "tipo": "Deroga",
+  "fragmento": "la libertad y la seguridad de las personas y en general los derechos fundamentales consagrados en la Constitución de 1991, han resultado afectados”. El Presidente del Honorable Senado de la República, Que el artículo 8º de la Ley 418 de 1997",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202631%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 9 del texto capturado (hash 3a3d1fd94c79a283)."
+ }
+]

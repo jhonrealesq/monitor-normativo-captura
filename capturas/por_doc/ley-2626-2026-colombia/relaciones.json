@@ -1,0 +1,44 @@
+[
+ {
+  "id": "rel-159ed23df193",
+  "origen_id": "ley-2626-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 2627 de 2026",
+  "parte": "",
+  "tipo": "Reglamenta",
+  "fragmento": "Artículo 14. Reglamentación l Gobierno nacional reglamentará la Viviane Aleyda Morales Hoyos. presente ley dentro de los seis (6) meses siguientes a su promulgación. La Ministra de Tecnologías de la Información y las Comunicaciones, Alexandra Falla Zerrate LEY 2627 DE 2026",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202626%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 14 del texto capturado (hash a64a502350b6c41e)."
+ },
+ {
+  "id": "rel-396cda1ae8a4",
+  "origen_id": "ley-2626-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 599 de 2000",
+  "parte": "",
+  "tipo": "Modifica",
+  "fragmento": "(agosto 24) por medio de la cual se crea el tipo penal de acceso carnal a animales, se modifica la Ley 599 de 2000",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202626%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 14 del texto capturado (hash a64a502350b6c41e)."
+ },
+ {
+  "id": "rel-36eb4675489b",
+  "origen_id": "ley-2626-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 599 de 2000",
+  "parte": "",
+  "tipo": "Adiciona",
+  "fragmento": "Artículo 2°. Adiciónese a la Ley 599 de 2000",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202626%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 2 del texto capturado (hash 8e9a4bb7c9aa116f)."
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "rel-6f1cc94d0057",
+  "origen_id": "ley-2625-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Decreto 410 de 1971",
+  "parte": "un inciso al artículo 518",
+  "tipo": "Adiciona",
+  "fragmento": "(agosto 24) por medio del cual se establece el derecho a fijar el aviso de traslado de local comercial, a través de la adición de un inciso al artículo 518 del Decreto número 410 de 1971",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202625%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 5 del texto capturado (hash 5274c35d135f4d30)."
+ },
+ {
+  "id": "rel-4b0dbdd3966f",
+  "origen_id": "ley-2625-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Decreto 410 de 1971",
+  "parte": "Artículo 1º. Objeto. La presente ley tiene por objeto modificar competencia desleal. el artículo 518",
+  "tipo": "Modifica",
+  "fragmento": "Artículo 1º. Objeto. La presente ley tiene por objeto modificar competencia desleal. el artículo 518 del Decreto número 410 de 1971",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202625%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 1 del texto capturado (hash 5ddfaf56a6625bf3)."
+ }
+]

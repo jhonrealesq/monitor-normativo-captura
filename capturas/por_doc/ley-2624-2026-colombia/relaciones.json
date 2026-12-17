@@ -1,0 +1,44 @@
+[
+ {
+  "id": "rel-e1975c152907",
+  "origen_id": "ley-2624-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Ley 1618 de 2013",
+  "parte": "",
+  "tipo": "Reglamenta",
+  "fragmento": "Artículo 2º. Eliminación de Barreras. Los vehículos que a la entrada en vigencia de la presente ley el Ministerio de Transporte habitualmente transporten o sean conducidos por personas con deberá actualizar la reglamentación del numeral 6 del artículo 15 de discapacidad estarán exentos de las restricciones de movilidad (pico y la Ley 1618 de 2013",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202624%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 2 del texto capturado (hash 95dd205a61fb1557)."
+ },
+ {
+  "id": "rel-ab5c0260e8b3",
+  "origen_id": "ley-2624-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Decreto 410 de 1971",
+  "parte": "un inciso al artículo 518",
+  "tipo": "Adiciona",
+  "fragmento": "(agosto 24) por medio del cual se establece el derecho a fijar el aviso de traslado de local comercial, a través de la adición de un inciso al artículo 518 del Decreto número 410 de 1971",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202624%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 5 del texto capturado (hash 5274c35d135f4d30)."
+ },
+ {
+  "id": "rel-c8f709f816b4",
+  "origen_id": "ley-2624-2026-colombia",
+  "destino_id": "",
+  "destino_ref": "Decreto 410 de 1971",
+  "parte": "Artículo 1º. Objeto. La presente ley tiene por objeto modificar competencia desleal. el artículo 518",
+  "tipo": "Modifica",
+  "fragmento": "Artículo 1º. Objeto. La presente ley tiene por objeto modificar competencia desleal. el artículo 518 del Decreto número 410 de 1971",
+  "fragmento_literal": "sí",
+  "fuente_url": "https://sidn.ramajudicial.gov.co/SIDN//NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202026/Ley%202624%20de%202026.pdf",
+  "metodo": "Captura de texto completo",
+  "estado_validacion": "Sugerida por IA",
+  "nota": "Identificada en Artículo 1 del texto capturado (hash 5ddfaf56a6625bf3)."
+ }
+]
