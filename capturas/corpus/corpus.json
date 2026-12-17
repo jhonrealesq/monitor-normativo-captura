@@ -407,14 +407,14 @@
  {
   "doc_id": "decreto-2026070005139-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 84,
   "articulos": 66,
   "caracteres": 115104,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.007%20-%20D.pdf",
   "archivo": "originales/8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a.pdf",
   "clave": "decreto-2026070005139-2026-antioquia-gobernacion-de-antioquia"
@@ -422,14 +422,14 @@
  {
   "doc_id": "decreto-2026070005140-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 84,
   "articulos": 66,
   "caracteres": 115104,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.007%20-%20D.pdf",
   "archivo": "originales/8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a.pdf",
   "clave": "decreto-2026070005140-2026-antioquia-gobernacion-de-antioquia"
@@ -437,14 +437,14 @@
  {
   "doc_id": "decreto-2026070005141-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 84,
   "articulos": 66,
   "caracteres": 115104,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.007%20-%20D.pdf",
   "archivo": "originales/8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a.pdf",
   "clave": "decreto-2026070005141-2026-antioquia-gobernacion-de-antioquia"
@@ -452,14 +452,14 @@
  {
   "doc_id": "decreto-2026070005143-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 84,
   "articulos": 66,
   "caracteres": 115104,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.007%20-%20D.pdf",
   "archivo": "originales/8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a.pdf",
   "clave": "decreto-2026070005143-2026-antioquia-gobernacion-de-antioquia"
@@ -467,14 +467,14 @@
  {
   "doc_id": "decreto-2026070005144-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 84,
   "articulos": 66,
   "caracteres": 115104,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.007%20-%20D.pdf",
   "archivo": "originales/8539bdb44e8d0b5930973019bccbf76271491f4c8d8cc0a72fb423ee2bb3d07a.pdf",
   "clave": "decreto-2026070005144-2026-antioquia-gobernacion-de-antioquia"
@@ -721,8 +721,8 @@
  },
  {
   "doc_id": "decreto-med-2026-40-000144-2026-medellin-alcaldia-de-medellin",
-  "sha256": "70fc4240913c08814c0cae8a595104a8e0d144dc946c573835b4433a2368ba6c",
-  "fecha_captura": "2026-11-16",
+  "sha256": "d06c2b281ce1df048ad2218feaec4ce8be49a19fb1e58f0925fe961d0f314c06",
+  "fecha_captura": "2026-12-17",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -731,7 +731,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.medellin.gov.co/statements/innovaciondigital/gacetas/consulta-publica/5980",
-  "archivo": "originales/70fc4240913c08814c0cae8a595104a8e0d144dc946c573835b4433a2368ba6c.html",
+  "archivo": "originales/d06c2b281ce1df048ad2218feaec4ce8be49a19fb1e58f0925fe961d0f314c06.html",
   "clave": "decreto-med-2026-40-000144-2026-medellin-alcaldia-de-medellin"
  },
  {
@@ -1966,8 +1966,8 @@
  },
  {
   "doc_id": "proyecto-de-ley-96e47f18-s-f-colombia-congreso-de-la-republica",
-  "sha256": "835f9485e3590cc632366eef4e1fef2cab82b347415329704b8c3acb6b01fe38",
-  "fecha_captura": "2026-11-16",
+  "sha256": "8d743a37dce339151d5b7ca896aedbc8020773b8a12fb2e432030e777a3130d8",
+  "fecha_captura": "2026-12-17",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -1976,7 +1976,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.senado.gov.co/index.php/el-senado/noticias/7708-el-pueblo-que-inspiro-a-garcia-marquez-seria-patrimonio-de-la-nacion",
-  "archivo": "originales/835f9485e3590cc632366eef4e1fef2cab82b347415329704b8c3acb6b01fe38.html",
+  "archivo": "originales/8d743a37dce339151d5b7ca896aedbc8020773b8a12fb2e432030e777a3130d8.html",
   "clave": "proyecto-de-ley-96e47f18-s-f-colombia-congreso-de-la-republica"
  },
  {
@@ -2131,8 +2131,8 @@
  },
  {
   "doc_id": "proyecto-de-resolucion-87ebbd9a-2026-colombia-ministerio-de-ambiente-y",
-  "sha256": "114156d636de7e01b07473c3fb09feae4f889802aaabdbc0e19780b878c097bf",
-  "fecha_captura": "2026-11-16",
+  "sha256": "1121a5013dd6884b5d29c6103e5e762cda1d17c50affe6cd22bfcc78d2e48454",
+  "fecha_captura": "2026-12-17",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
@@ -2141,7 +2141,7 @@
   "estado": "capturado",
   "aviso": "",
   "url": "https://www.minambiente.gov.co/patria-milagro-propone-reglamentacion-para-proteger-a-las-abejas-nativas/",
-  "archivo": "originales/114156d636de7e01b07473c3fb09feae4f889802aaabdbc0e19780b878c097bf.html",
+  "archivo": "originales/1121a5013dd6884b5d29c6103e5e762cda1d17c50affe6cd22bfcc78d2e48454.html",
   "clave": "proyecto-de-resolucion-87ebbd9a-2026-colombia-ministerio-de-ambiente-y"
  },
  {
@@ -2402,14 +2402,14 @@
  {
   "doc_id": "resolucion-s-2026061010782-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "12d2543890e1dc24bef513063a2feaa7e291b9213cd9c7b9b5cba616957ac4d7",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 95,
   "articulos": 92,
   "caracteres": 118079,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.006%20-%20R%20.pdf",
   "archivo": "originales/12d2543890e1dc24bef513063a2feaa7e291b9213cd9c7b9b5cba616957ac4d7.pdf",
   "clave": "resolucion-s-2026061010782-2026-antioquia-gobernacion-de-antioquia"
@@ -2417,14 +2417,14 @@
  {
   "doc_id": "resolucion-s-2026061010805-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "12d2543890e1dc24bef513063a2feaa7e291b9213cd9c7b9b5cba616957ac4d7",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 95,
   "articulos": 92,
   "caracteres": 118079,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.006%20-%20R%20.pdf",
   "archivo": "originales/12d2543890e1dc24bef513063a2feaa7e291b9213cd9c7b9b5cba616957ac4d7.pdf",
   "clave": "resolucion-s-2026061010805-2026-antioquia-gobernacion-de-antioquia"
@@ -2432,14 +2432,14 @@
  {
   "doc_id": "resolucion-s-2026061334793-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "12d2543890e1dc24bef513063a2feaa7e291b9213cd9c7b9b5cba616957ac4d7",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 95,
   "articulos": 92,
   "caracteres": 118079,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.006%20-%20R%20.pdf",
   "archivo": "originales/12d2543890e1dc24bef513063a2feaa7e291b9213cd9c7b9b5cba616957ac4d7.pdf",
   "clave": "resolucion-s-2026061334793-2026-antioquia-gobernacion-de-antioquia"
@@ -2447,14 +2447,14 @@
  {
   "doc_id": "resolucion-s-2026061334918-2026-antioquia-gobernacion-de-antioquia",
   "sha256": "ad6885f3738486b1064e1277c3d936bba38009e040af57cd1d9b3dcc8586db2f",
-  "fecha_captura": "2026-11-16",
+  "fecha_captura": "2026-12-17",
   "metodo": "pdftotext -layout",
   "unidades": 59,
   "articulos": 54,
   "caracteres": 100212,
   "notas_vigencia": 0,
   "estado": "capturado",
-  "aviso": "",
+  "aviso": "sin cambios desde la captura anterior",
   "url": "https://www.antioquia.gov.co/images/gaceta/2026/11/GACETA%2026.008%20-%20R.pdf",
   "archivo": "originales/ad6885f3738486b1064e1277c3d936bba38009e040af57cd1d9b3dcc8586db2f.pdf",
   "clave": "resolucion-s-2026061334918-2026-antioquia-gobernacion-de-antioquia"
