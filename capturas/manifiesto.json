@@ -11520,5 +11520,21 @@
   "url_fuente": "",
   "alternas_probadas": [],
   "nota": "la URL es un listado que comparten 6 registros: no se descarga; la corrida del monitor debe enviar la URL propia del documento"
+ },
+ {
+  "doc_id": "proyecto-de-acuerdo-113-2026-s-f-medellin-concejo-de-medellin",
+  "url": "https://simi.concejodemedellin.gov.co/simi3/invitados/proyectos/proyectos.xhtml",
+  "fecha_captura": "2026-12-19",
+  "estado": "sin URL del documento",
+  "sha256": "",
+  "bytes": 0,
+  "content_type": "",
+  "archivo": "",
+  "texto": "",
+  "metodo_extraccion": "",
+  "unidades": 0,
+  "url_fuente": "",
+  "alternas_probadas": [],
+  "nota": "la URL es un listado que comparten 6 registros: no se descarga; la corrida del monitor debe enviar la URL propia del documento"
  }
 ]
