@@ -1411,17 +1411,17 @@
  },
  {
   "doc_id": "proyecto-de-decreto-b8179e82-2026-colombia-ministerio-de-vivienda-ciudad",
-  "sha256": "2ebe409c7cb364cf14af904d42f0b71764e920064a2386f2ea9274dc46ac950d",
-  "fecha_captura": "2026-11-14",
+  "sha256": "6586d6fb11faaea65bdab91dc916271412a070d843ccfdbcf1e0131baf3fd128",
+  "fecha_captura": "2026-12-22",
   "metodo": "html.parser",
   "unidades": 1,
   "articulos": 0,
-  "caracteres": 1555,
+  "caracteres": 1581,
   "notas_vigencia": 0,
   "estado": "capturado",
   "aviso": "",
   "url": "https://minvivienda.gov.co/tramites-y-servicios/consultas-publicas/por-el-cual-se-reglamenta-el-articulo-25-de-la-ley-2079-de-2021-adicionando-una-disposicion-al-decreto-1077-de-2015-en-materia-de-obras-por-impuestos",
-  "archivo": "originales/2ebe409c7cb364cf14af904d42f0b71764e920064a2386f2ea9274dc46ac950d.html",
+  "archivo": "originales/6586d6fb11faaea65bdab91dc916271412a070d843ccfdbcf1e0131baf3fd128.html",
   "clave": "proyecto-de-decreto-b8179e82-2026-colombia-ministerio-de-vivienda-ciudad"
  },
  {
